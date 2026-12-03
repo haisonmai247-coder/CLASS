@@ -1,23 +1,19 @@
-# De bai goc
+
 Lab CSS*/
 
-# File Word va file tam cua Office
 *.docx
 ~$*
 
-# Ghi chu, ban nhap ca nhan
 _BanGiao/
 TraLoi_TongKet.md
 BaiTap_CaNhan_CSS_CoBan.pdf
 
-# File tu sinh cua he dieu hanh, editor
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# File tam, log, moi truong
 *.log
 *.tmp
 *.bak
