@@ -23,7 +23,7 @@
     <div class="wrap hero-grid">
       <div>
         <h1>Mai Hải Sơn</h1>
-        <p class="lead">Tôi học CSS bằng cách viết từng rule, mở trình duyệt và xem điều gì thay đổi. Trang này lưu lại 13 bài tập của Lab 04.</p>
+        <p class="lead">Đây là trang tổng hợp 13 bài tập CSS tôi đã làm trong Lab 04. Tôi học bằng cách viết từng đoạn code rồi mở trình duyệt xem kết quả.</p>
         <dl class="profile">
           <div><dt>MSSV</dt><dd>87243020286</dd></div>
           <div><dt>Lớp học phần</dt><dd>26C3INF50902701</dd></div>
@@ -48,8 +48,8 @@
     <section class="wrap block" id="gioi-thieu">
       <h2>Về bài thực hành</h2>
       <div class="prose">
-        <p>Lab 04 bắt đầu từ một trang HTML chưa có định dạng, trang chia sẻ ảnh du lịch Share Your Travels. Mục tiêu của tôi là hiểu cách CSS được gắn vào trang, cách chọn đúng phần tử cần định dạng và cách trình duyệt quyết định rule nào có hiệu lực.</p>
-        <p>HTML cho biết nội dung là gì, còn CSS quyết định nội dung đó được nhìn thấy ra sao: màu sắc, bố cục, khoảng cách, kiểu chữ và cả phản hồi khi rê chuột. Những điều này ảnh hưởng trực tiếp đến việc người dùng đọc có dễ không và có tìm thấy thứ họ cần hay không.</p>
+        <p>Lab 04 bắt đầu từ trang chia sẻ ảnh du lịch Share Your Travels, lúc đầu chỉ có HTML nên nhìn khá đơn giản. Mục tiêu của tôi là biết cách thêm CSS vào trang, chọn đúng chỗ cần trang trí và hiểu vì sao có lúc viết CSS mà không thấy thay đổi.</p>
+        <p>HTML tạo ra nội dung, còn CSS làm cho nội dung đó đẹp và dễ nhìn hơn: màu sắc, cách sắp xếp, khoảng cách, kiểu chữ và hiệu ứng khi rê chuột. Nhờ vậy người xem đọc dễ hơn và tìm thứ mình cần nhanh hơn.</p>
       </div>
     </section>
 
@@ -73,7 +73,7 @@
             <a class="card" href="Lab04/Exercise02/lab04-exercise02.html">
               <span class="card-no">4.2</span>
               <strong>Embedded Style Sheets</strong>
-              <span>CSS trong thẻ style và thứ tự ưu tiên.</span>
+              <span>Viết CSS trong thẻ style ở đầu trang.</span>
               <code>&lt;style&gt; h1 { } &lt;/style&gt;</code>
             </a>
           </li>
@@ -89,7 +89,7 @@
       </section>
       <section class="group">
         <header class="group-head">
-          <h3>Bộ chọn</h3>
+          <h3>Chọn phần cần trang trí</h3>
           <p>Exercise 4.4–4.7</p>
         </header>
         <ul class="cards">
@@ -105,7 +105,7 @@
             <a class="card" href="Lab04/Exercise05/lab04-exercise05.html">
               <span class="card-no">4.5</span>
               <strong>Attribute Selectors</strong>
-              <span>Chọn theo giá trị thuộc tính title.</span>
+              <span>Chọn theo nội dung ghi trong title.</span>
               <code>[title^="Calgary"]</code>
             </a>
           </li>
@@ -113,7 +113,7 @@
             <a class="card" href="Lab04/Exercise06/lab04-exercise06.html">
               <span class="card-no">4.6</span>
               <strong>Pseudo Selectors and Lists</strong>
-              <span>Trạng thái liên kết, menu nằm ngang.</span>
+              <span>Đổi màu link khi rê chuột, menu nằm ngang.</span>
               <code>a:hover  nav ul li</code>
             </a>
           </li>
@@ -121,7 +121,7 @@
             <a class="card" href="Lab04/Exercise07/lab04-exercise07.html">
               <span class="card-no">4.7</span>
               <strong>Contextual Selectors</strong>
-              <span>Hậu duệ, con trực tiếp, cùng cấp.</span>
+              <span>Chọn theo vị trí so với thẻ khác.</span>
               <code>section&gt;p  h3+p  h3~p</code>
             </a>
           </li>
@@ -129,7 +129,7 @@
       </section>
       <section class="group">
         <header class="group-head">
-          <h3>Cascade, Box Model và nền</h3>
+          <h3>Thứ tự ưu tiên, khoảng cách và nền</h3>
           <p>Exercise 4.8–4.10</p>
         </header>
         <ul class="cards">
@@ -137,7 +137,7 @@
             <a class="card" href="Lab04/Exercise08/lab04-exercise08.html">
               <span class="card-no">4.8</span>
               <strong>CSS Cascade</strong>
-              <span>Element, class, id: rule nào thắng?</span>
+              <span>Thẻ, class, id: cái nào được ưu tiên?</span>
               <code>p &lt; .last &lt; #verylast</code>
             </a>
           </li>
@@ -145,7 +145,7 @@
             <a class="card" href="Lab04/Exercise09/lab04-exercise09.html">
               <span class="card-no">4.9</span>
               <strong>Borders, Margins, and Padding</strong>
-              <span>CSS reset và khoảng cách quanh ảnh.</span>
+              <span>Chỉnh viền và khoảng cách quanh ảnh.</span>
               <code>margin: 2em</code>
             </a>
           </li>
@@ -153,7 +153,7 @@
             <a class="card" href="Lab04/Exercise10/lab04-exercise10.html">
               <span class="card-no">4.10</span>
               <strong>Background Style</strong>
-              <span>Nền bo góc và icon cắt từ sprite.</span>
+              <span>Nền bo góc và icon lấy từ ảnh lớn.</span>
               <code>background-position</code>
             </a>
           </li>
@@ -196,19 +196,19 @@
     <section class="wrap block" id="da-hoc">
       <h2>Những điều tôi đã học được</h2>
       <div class="learn">
-        <article><h3>Ba cách viết CSS</h3><p>Viết thẳng vào thẻ thì nhanh nhưng khó sửa. Đặt trong thẻ style thì dùng được cho một trang. Tách thành file riêng thì nhiều trang dùng chung, nên đây là cách tôi chọn cho trang chủ này.</p></article>
-        <article><h3>Chọn đúng phần tử</h3><p>Tôi có thể gọi phần tử bằng tên thẻ, class, id, giá trị thuộc tính, trạng thái như :hover, hoặc bằng vị trí của nó so với phần tử khác. Chỉ đổi dấu cách thành dấu &gt; là tập phần tử được chọn đã khác.</p></article>
-        <article><h3>Rule nào thắng</h3><p>Id mạnh hơn class, class mạnh hơn tên thẻ. Khi bằng nhau, rule viết sau được dùng. Giá trị kế thừa từ phần tử cha thì luôn yếu hơn rule tác động trực tiếp.</p></article>
-        <article><h3>Mọi thứ đều là hộp</h3><p>Padding đẩy nội dung ra xa viền, margin đẩy hộp ra xa hộp khác. Tôi cũng gặp trường hợp hai margin dọc kề nhau gộp thành một, nên khoảng cách không tăng như tôi nghĩ.</p></article>
-        <article><h3>Nền và sprite</h3><p>Một tấm ảnh chứa nhiều icon vẫn có thể chỉ hiện đúng icon cần dùng, nhờ giới hạn kích thước hộp và dịch nền bằng giá trị âm. Trình duyệt chỉ phải tải một file.</p></article>
-        <article><h3>Chữ và đoạn văn</h3><p>Dùng rem thì cỡ chữ co giãn theo cỡ chữ gốc. Font ngoài cần có font dự phòng. Giãn dòng và thụt đầu dòng vừa phải làm đoạn văn dài dễ đọc hơn hẳn.</p></article>
+        <article><h3>Ba cách viết CSS</h3><p>Viết thẳng vào thẻ thì nhanh nhưng sau này khó sửa. Viết trong thẻ style thì dùng được cho một trang. Viết ra file riêng thì nhiều trang dùng chung, chỉ cần sửa một nơi.</p></article>
+        <article><h3>Chọn đúng chỗ cần sửa</h3><p>Tôi có thể chọn theo tên thẻ, class, id, hoặc chọn link lúc rê chuột vào. Chỉ cần thêm dấu &gt; là kết quả đã khác: section&gt;p chỉ lấy thẻ p nằm ngay bên trong section.</p></article>
+        <article><h3>Cái nào được ưu tiên</h3><p>Id được ưu tiên hơn class, class được ưu tiên hơn tên thẻ. Nếu ngang nhau thì đoạn viết sau được áp dụng.</p></article>
+        <article><h3>Khoảng cách và viền</h3><p>Padding là khoảng cách từ nội dung tới viền, margin là khoảng cách với các phần bên ngoài. Có lúc hai margin trên dưới bị gộp thành một nên khoảng cách không tăng thêm.</p></article>
+        <article><h3>Ảnh nền và icon</h3><p>Nhiều icon có thể nằm chung trong một tấm ảnh. Chỉ cần giới hạn khung và kéo ảnh tới đúng vị trí là hiện được icon cần dùng.</p></article>
+        <article><h3>Chữ và đoạn văn</h3><p>Tôi biết cách đổi cỡ chữ, dùng font từ Google Fonts, thụt đầu dòng và giãn dòng để đoạn văn dài dễ đọc hơn.</p></article>
       </div>
     </section>
 
     <section class="reflect" id="tu-danh-gia">
       <div class="wrap">
         <h2>Tự đánh giá</h2>
-        <p>Qua Lab 04, tôi hiểu rằng giao diện đẹp phải bắt đầu từ một bộ quy tắc rõ ràng. Ba phần quan trọng nhất với tôi là bộ chọn, cascade và box model. Exercise 4.8 khó nhất, vì phải đoán trước rule nào thắng rồi mới mở trình duyệt kiểm tra. Exercise 4.9 hữu ích nhất: chỉ cần chỉnh margin, padding và border là khung ảnh đã gọn gàng, dễ nhìn. Với website thương mại điện tử, tôi có thể dùng chúng để làm thẻ sản phẩm, menu có trạng thái hover, nút mua hàng nổi bật và khu vực đánh giá dễ đọc. Màu sắc và kiểu chữ đặt trong file CSS chung sẽ giúp trang chủ và trang chi tiết nhất quán. Tôi cần luyện thêm Flexbox, Grid và thiết kế responsive.</p>
+        <p>Với tôi, quan trọng nhất là nắm rõ bố cục và thứ tự xuất hiện của các đối tượng. Exercise hữu ích nhất là 4.9, vì nó giúp tôi hiểu padding, border và margin, những thứ dùng ở hầu hết trang web. Exercise khó nhất là 4.8, vì nhiều đoạn CSS cùng áp dụng cho một dòng chữ nên khó biết màu nào được hiển thị. Tôi xử lý bằng cách so sánh thẻ, class và id xem cái nào được ưu tiên. Với website bán hàng, CSS giúp giao diện đẹp hơn so với chỉ dùng HTML, ví dụ như thẻ sản phẩm, menu và nút mua hàng. Tôi cần cải thiện thêm kiến thức CSS, nhất là cách sắp xếp bố cục để các phần không bị chồng chéo lên nhau.</p>
       </div>
     </section>
   </main>
