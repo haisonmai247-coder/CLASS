@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mai Hải Sơn – CSS cơ bản, Lab 04</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <div class="wrap">
+      <a class="brand" href="#top">CSS cơ bản</a>
+      <ul>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#bai-tap">Exercise</a></li>
+        <li><a href="#da-hoc">Đã học</a></li>
+        <li><a href="#tu-danh-gia">Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Mai Hải Sơn</h1>
+        <p class="lead">Tôi học CSS bằng cách viết từng rule, mở trình duyệt và xem điều gì thay đổi. Trang này lưu lại 13 bài tập của Lab 04.</p>
+        <dl class="profile">
+          <div><dt>MSSV</dt><dd>87243020286</dd></div>
+          <div><dt>Lớp học phần</dt><dd>26C3INF50902701</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/haisonmai247-coder">haisonmai247-coder</a></dd></div>
+        </dl>
+        <p class="actions">
+          <a class="btn" href="#bai-tap">Xem các Exercise</a>
+          <a class="btn btn-line" href="Lab04/index.html">Trang Lab 04</a>
+        </p>
+      </div>
+      <div class="box box-margin"><span>margin</span>
+        <div class="box box-border"><span>border</span>
+          <div class="box box-padding"><span>padding</span>
+            <img src="Lab04/images/avatar.svg" alt="Ảnh đại diện của Mai Hải Sơn" width="200" height="200">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap block" id="gioi-thieu">
+      <h2>Về bài thực hành</h2>
+      <div class="prose">
+        <p>Lab 04 bắt đầu từ một trang HTML chưa có định dạng, trang chia sẻ ảnh du lịch Share Your Travels. Mục tiêu của tôi là hiểu cách CSS được gắn vào trang, cách chọn đúng phần tử cần định dạng và cách trình duyệt quyết định rule nào có hiệu lực.</p>
+        <p>HTML cho biết nội dung là gì, còn CSS quyết định nội dung đó được nhìn thấy ra sao: màu sắc, bố cục, khoảng cách, kiểu chữ và cả phản hồi khi rê chuột. Những điều này ảnh hưởng trực tiếp đến việc người dùng đọc có dễ không và có tìm thấy thứ họ cần hay không.</p>
+      </div>
+    </section>
+
+    <div class="wrap block" id="bai-tap">
+      <h2>13 Exercise của Lab 04</h2>
+      <section class="group">
+        <header class="group-head">
+          <h3>Đưa CSS vào trang</h3>
+          <p>Exercise 4.1–4.3</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Lab04/Exercise01/lab04-exercise01.html">
+              <span class="card-no">4.1</span>
+              <strong>Adding Styles</strong>
+              <span>Đổi màu chữ, màu nền ngay trong thẻ h1.</span>
+              <code>style="color: red"</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise02/lab04-exercise02.html">
+              <span class="card-no">4.2</span>
+              <strong>Embedded Style Sheets</strong>
+              <span>CSS trong thẻ style và thứ tự ưu tiên.</span>
+              <code>&lt;style&gt; h1 { } &lt;/style&gt;</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise03/lab04-exercise03.html">
+              <span class="card-no">4.3</span>
+              <strong>External Style Sheets</strong>
+              <span>Tách CSS ra file riêng, nối bằng thẻ link.</span>
+              <code>&lt;link rel="stylesheet"&gt;</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h3>Bộ chọn</h3>
+          <p>Exercise 4.4–4.7</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Lab04/Exercise04/lab04-exercise04.html">
+              <span class="card-no">4.4</span>
+              <strong>Element, Class, and ID Selectors</strong>
+              <span>Chọn theo tên thẻ, class và id.</span>
+              <code>h3#reviews  .first</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise05/lab04-exercise05.html">
+              <span class="card-no">4.5</span>
+              <strong>Attribute Selectors</strong>
+              <span>Chọn theo giá trị thuộc tính title.</span>
+              <code>[title^="Calgary"]</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise06/lab04-exercise06.html">
+              <span class="card-no">4.6</span>
+              <strong>Pseudo Selectors and Lists</strong>
+              <span>Trạng thái liên kết, menu nằm ngang.</span>
+              <code>a:hover  nav ul li</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise07/lab04-exercise07.html">
+              <span class="card-no">4.7</span>
+              <strong>Contextual Selectors</strong>
+              <span>Hậu duệ, con trực tiếp, cùng cấp.</span>
+              <code>section&gt;p  h3+p  h3~p</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h3>Cascade, Box Model và nền</h3>
+          <p>Exercise 4.8–4.10</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Lab04/Exercise08/lab04-exercise08.html">
+              <span class="card-no">4.8</span>
+              <strong>CSS Cascade</strong>
+              <span>Element, class, id: rule nào thắng?</span>
+              <code>p &lt; .last &lt; #verylast</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise09/lab04-exercise09.html">
+              <span class="card-no">4.9</span>
+              <strong>Borders, Margins, and Padding</strong>
+              <span>CSS reset và khoảng cách quanh ảnh.</span>
+              <code>margin: 2em</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise10/lab04-exercise10.html">
+              <span class="card-no">4.10</span>
+              <strong>Background Style</strong>
+              <span>Nền bo góc và icon cắt từ sprite.</span>
+              <code>background-position</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h3>Chữ và đoạn văn</h3>
+          <p>Exercise 4.11–4.13</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Lab04/Exercise11/lab04-exercise11.html">
+              <span class="card-no">4.11</span>
+              <strong>CSS Font Sizes</strong>
+              <span>Cỡ chữ bằng px, rem và phần trăm.</span>
+              <code>font-size: 1.5rem</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise12/lab04-exercise12.html">
+              <span class="card-no">4.12</span>
+              <strong>CSS Fonts</strong>
+              <span>Font Lobster và Lato từ Google Fonts.</span>
+              <code>font-family: Lobster</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Lab04/Exercise13/lab04-exercise13.html">
+              <span class="card-no">4.13</span>
+              <strong>CSS Paragraphs</strong>
+              <span>Căn lề, thụt dòng, giãn dòng, đổ bóng.</span>
+              <code>text-indent: 2em</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="wrap block" id="da-hoc">
+      <h2>Những điều tôi đã học được</h2>
+      <div class="learn">
+        <article><h3>Ba cách viết CSS</h3><p>Viết thẳng vào thẻ thì nhanh nhưng khó sửa. Đặt trong thẻ style thì dùng được cho một trang. Tách thành file riêng thì nhiều trang dùng chung, nên đây là cách tôi chọn cho trang chủ này.</p></article>
+        <article><h3>Chọn đúng phần tử</h3><p>Tôi có thể gọi phần tử bằng tên thẻ, class, id, giá trị thuộc tính, trạng thái như :hover, hoặc bằng vị trí của nó so với phần tử khác. Chỉ đổi dấu cách thành dấu &gt; là tập phần tử được chọn đã khác.</p></article>
+        <article><h3>Rule nào thắng</h3><p>Id mạnh hơn class, class mạnh hơn tên thẻ. Khi bằng nhau, rule viết sau được dùng. Giá trị kế thừa từ phần tử cha thì luôn yếu hơn rule tác động trực tiếp.</p></article>
+        <article><h3>Mọi thứ đều là hộp</h3><p>Padding đẩy nội dung ra xa viền, margin đẩy hộp ra xa hộp khác. Tôi cũng gặp trường hợp hai margin dọc kề nhau gộp thành một, nên khoảng cách không tăng như tôi nghĩ.</p></article>
+        <article><h3>Nền và sprite</h3><p>Một tấm ảnh chứa nhiều icon vẫn có thể chỉ hiện đúng icon cần dùng, nhờ giới hạn kích thước hộp và dịch nền bằng giá trị âm. Trình duyệt chỉ phải tải một file.</p></article>
+        <article><h3>Chữ và đoạn văn</h3><p>Dùng rem thì cỡ chữ co giãn theo cỡ chữ gốc. Font ngoài cần có font dự phòng. Giãn dòng và thụt đầu dòng vừa phải làm đoạn văn dài dễ đọc hơn hẳn.</p></article>
+      </div>
+    </section>
+
+    <section class="reflect" id="tu-danh-gia">
+      <div class="wrap">
+        <h2>Tự đánh giá</h2>
+        <p>Qua Lab 04, tôi hiểu rằng giao diện đẹp phải bắt đầu từ một bộ quy tắc rõ ràng. Ba phần quan trọng nhất với tôi là bộ chọn, cascade và box model. Exercise 4.8 khó nhất, vì phải đoán trước rule nào thắng rồi mới mở trình duyệt kiểm tra. Exercise 4.9 hữu ích nhất: chỉ cần chỉnh margin, padding và border là khung ảnh đã gọn gàng, dễ nhìn. Với website thương mại điện tử, tôi có thể dùng chúng để làm thẻ sản phẩm, menu có trạng thái hover, nút mua hàng nổi bật và khu vực đánh giá dễ đọc. Màu sắc và kiểu chữ đặt trong file CSS chung sẽ giúp trang chủ và trang chi tiết nhất quán. Tôi cần luyện thêm Flexbox, Grid và thiết kế responsive.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Mai Hải Sơn · 87243020286 · Phát triển ứng dụng TMĐT, Chương 3: CSS</p>
+    </div>
+  </footer>
+</body>
+</html>

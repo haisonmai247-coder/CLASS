@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 04 – Introduction to CSS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <div class="wrap">
+      <a class="brand" href="../index.html">CSS cơ bản</a>
+      <ul>
+        <li><a href="../index.html">Trang chủ</a></li>
+        <li><a href="Lab04.pdf">Đề bài (PDF)</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main>
+    <div class="wrap block">
+      <h1>Lab 04: Introduction to CSS</h1>
+      <p class="lead">Chọn một Exercise để xem kết quả trên trình duyệt.</p>
+      <section class="group">
+        <header class="group-head">
+          <h2>Đưa CSS vào trang</h2>
+          <p>Exercise 4.1–4.3</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise01/lab04-exercise01.html">
+              <span class="card-no">4.1</span>
+              <strong>Adding Styles</strong>
+              <span>Đổi màu chữ, màu nền ngay trong thẻ h1.</span>
+              <code>style="color: red"</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise02/lab04-exercise02.html">
+              <span class="card-no">4.2</span>
+              <strong>Embedded Style Sheets</strong>
+              <span>CSS trong thẻ style và thứ tự ưu tiên.</span>
+              <code>&lt;style&gt; h1 { } &lt;/style&gt;</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise03/lab04-exercise03.html">
+              <span class="card-no">4.3</span>
+              <strong>External Style Sheets</strong>
+              <span>Tách CSS ra file riêng, nối bằng thẻ link.</span>
+              <code>&lt;link rel="stylesheet"&gt;</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Bộ chọn</h2>
+          <p>Exercise 4.4–4.7</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise04/lab04-exercise04.html">
+              <span class="card-no">4.4</span>
+              <strong>Element, Class, and ID Selectors</strong>
+              <span>Chọn theo tên thẻ, class và id.</span>
+              <code>h3#reviews  .first</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise05/lab04-exercise05.html">
+              <span class="card-no">4.5</span>
+              <strong>Attribute Selectors</strong>
+              <span>Chọn theo giá trị thuộc tính title.</span>
+              <code>[title^="Calgary"]</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise06/lab04-exercise06.html">
+              <span class="card-no">4.6</span>
+              <strong>Pseudo Selectors and Lists</strong>
+              <span>Trạng thái liên kết, menu nằm ngang.</span>
+              <code>a:hover  nav ul li</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise07/lab04-exercise07.html">
+              <span class="card-no">4.7</span>
+              <strong>Contextual Selectors</strong>
+              <span>Hậu duệ, con trực tiếp, cùng cấp.</span>
+              <code>section&gt;p  h3+p  h3~p</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Cascade, Box Model và nền</h2>
+          <p>Exercise 4.8–4.10</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise08/lab04-exercise08.html">
+              <span class="card-no">4.8</span>
+              <strong>CSS Cascade</strong>
+              <span>Element, class, id: rule nào thắng?</span>
+              <code>p &lt; .last &lt; #verylast</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise09/lab04-exercise09.html">
+              <span class="card-no">4.9</span>
+              <strong>Borders, Margins, and Padding</strong>
+              <span>CSS reset và khoảng cách quanh ảnh.</span>
+              <code>margin: 2em</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise10/lab04-exercise10.html">
+              <span class="card-no">4.10</span>
+              <strong>Background Style</strong>
+              <span>Nền bo góc và icon cắt từ sprite.</span>
+              <code>background-position</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Chữ và đoạn văn</h2>
+          <p>Exercise 4.11–4.13</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise11/lab04-exercise11.html">
+              <span class="card-no">4.11</span>
+              <strong>CSS Font Sizes</strong>
+              <span>Cỡ chữ bằng px, rem và phần trăm.</span>
+              <code>font-size: 1.5rem</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise12/lab04-exercise12.html">
+              <span class="card-no">4.12</span>
+              <strong>CSS Fonts</strong>
+              <span>Font Lobster và Lato từ Google Fonts.</span>
+              <code>font-family: Lobster</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise13/lab04-exercise13.html">
+              <span class="card-no">4.13</span>
+              <strong>CSS Paragraphs</strong>
+              <span>Căn lề, thụt dòng, giãn dòng, đổ bóng.</span>
+              <code>text-indent: 2em</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Mai Hải Sơn · 87243020286 · Phát triển ứng dụng TMĐT, Chương 3: CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
