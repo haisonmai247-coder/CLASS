@@ -40,8 +40,3 @@ https://haisonmai247-coder.github.io/CLASS/CSS-CoBan/
 ## 6. Hướng dẫn truy cập
 - Trên web: mở đường dẫn GitHub Pages, chọn Exercise ở trang chủ.
 - Trên máy: tải thư mục về, mở `index.html` bằng trình duyệt. Exercise 4.12 cần Internet để tải Google Fonts.
-
-## 7. Ghi chú
-- Bộ file gốc không có `lab04-exercise02.html`; file này được tạo từ Exercise 4.1.
-- Bộ file gốc không có `share.png` (Exercise 4.10, bước 3); ảnh được cắt từ `glyphicons-halflings.png`.
-- Liên kết `newyork.html` và `countries.php` là nội dung mẫu có sẵn của đề, không có trang đích.
