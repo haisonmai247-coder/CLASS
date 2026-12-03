@@ -35,7 +35,7 @@ Exercise01 chỉ có HTML (inline style). Exercise02 chỉ có HTML (CSS trong t
 | Exercise 4.11–4.13 | Chữ và đoạn văn | [4.11](Lab04/Exercise11/lab04-exercise11.html) CSS Font Sizes, [4.12](Lab04/Exercise12/lab04-exercise12.html) CSS Fonts, [4.13](Lab04/Exercise13/lab04-exercise13.html) CSS Paragraphs |
 
 ## 5. GitHub Pages
-[Điền đường dẫn sau khi triển khai]
+https://haisonmai247-coder.github.io/CLASS/CSS-CoBan/
 
 ## 6. Hướng dẫn truy cập
 - Trên web: mở đường dẫn GitHub Pages, chọn Exercise ở trang chủ.
