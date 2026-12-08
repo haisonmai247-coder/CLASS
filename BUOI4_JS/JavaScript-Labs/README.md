@@ -46,10 +46,10 @@ JavaScript-Labs/
 | [Lab 10](Lab10/index.html) – JavaScript 3: jQuery | 10 | [10.1](Lab10/Exercise01/index.html) Set Up jQuery, [10.2](Lab10/Exercise02/index.html) Basic Selectors, [10.3](Lab10/Exercise03/index.html) Advanced Selectors, [10.4](Lab10/Exercise04/index.html) jQuery Listeners, [10.5](Lab10/Exercise05/index.html) Inserting DOM Elements, [10.6](Lab10/Exercise06/index.html) Simple jQuery Animation, [10.7](Lab10/Exercise07/index.html) More jQuery Animation, [10.8](Lab10/Exercise08/index.html) Complex Animations, [10.9](Lab10/Exercise09/index.html) GET Requests, [10.10](Lab10/Exercise10/index.html) jqXHR Handling |
 
 ## 5. GitHub Pages
-- Trang chủ: [Điền sau khi triển khai GitHub Pages]
-- Lab 08: [Điền sau khi triển khai GitHub Pages]
-- Lab 09: [Điền sau khi triển khai GitHub Pages]
-- Lab 10: [Điền sau khi triển khai GitHub Pages]
+- Trang chủ: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/
+- Lab 08: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/Lab08/
+- Lab 09: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/Lab09/
+- Lab 10: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/Lab10/
 
 ## 6. Hướng dẫn truy cập và kiểm tra
 1. Mở trang chủ trên GitHub Pages, chọn **Lab 08**, **Lab 09** hoặc **Lab 10**.
