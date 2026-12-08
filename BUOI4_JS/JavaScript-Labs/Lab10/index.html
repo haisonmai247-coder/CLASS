@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 10 – JavaScript 3: jQuery</title>
+  <link rel="icon" href="../images/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <div class="wrap">
+      <a class="brand" href="../index.html">JavaScript <span>Labs</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="../index.html">Trang chủ</a></li>
+        <li><a href="../Lab08/index.html">Lab 08</a></li>
+        <li><a href="../Lab09/index.html">Lab 09</a></li>
+        <li><a href="../Lab10/index.html">Lab 10</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html">Trang chủ</a> / Lab 10</p>
+      <h1>Lab 10 – JavaScript 3: jQuery</h1>
+      <p class="lead">Cài jQuery, bộ chọn, sự kiện, chèn phần tử, hiệu ứng và gửi GET request. Chọn một Exercise để xem kết quả chạy trên trình duyệt.</p>
+      <nav class="lab-switch" aria-label="Chuyển bài Lab">
+        <a href="../Lab08/index.html">Lab 08</a>
+        <a href="../Lab09/index.html">Lab 09</a>
+        <a href="../Lab10/index.html" aria-current="page">Lab 10</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap block">
+      <section class="group">
+        <header class="group-head">
+          <h2>Cài đặt và bộ chọn</h2>
+          <p>Exercise 10.1–10.3</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise01/index.html">
+              <span class="card-no">10.1</span>
+              <strong>Set Up jQuery</strong>
+              <span>Nạp jQuery từ CDN, có bản trong máy dự phòng.</span>
+              <code>window.jQuery || document.write(…)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise02/index.html">
+              <span class="card-no">10.2</span>
+              <strong>Basic Selectors</strong>
+              <span>val, html, attr, css và addClass.</span>
+              <code>$(&#x27;#msgArea&#x27;).val(…)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise03/index.html">
+              <span class="card-no">10.3</span>
+              <strong>Advanced Selectors</strong>
+              <span>:password, :nth-child và :contains.</span>
+              <code>$(&#x27;form :nth-child(4n)&#x27;)</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Sự kiện và DOM</h2>
+          <p>Exercise 10.4–10.5</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise04/index.html">
+              <span class="card-no">10.4</span>
+              <strong>jQuery Listeners</strong>
+              <span>on, off, document ready và gọi nối tiếp.</span>
+              <code>.on(&quot;mousemove&quot;, …)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise05/index.html">
+              <span class="card-no">10.5</span>
+              <strong>Inserting DOM Elements</strong>
+              <span>after, before, append, prepend, appendTo, prependTo, insertBefore.</span>
+              <code>img.insertBefore(panel)</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Hiệu ứng</h2>
+          <p>Exercise 10.6–10.8</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise06/index.html">
+              <span class="card-no">10.6</span>
+              <strong>Simple jQuery Animation</strong>
+              <span>fadeIn, fadeOut, fadeToggle, slideUp, slideDown, slideToggle.</span>
+              <code>fadeToggle(500)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise07/index.html">
+              <span class="card-no">10.7</span>
+              <strong>More jQuery Animation</strong>
+              <span>Khung xem ảnh lớn đi theo con trỏ chuột.</span>
+              <code>$(&quot;#preview&quot;).fadeIn(1000)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise08/index.html">
+              <span class="card-no">10.8</span>
+              <strong>Complex Animations</strong>
+              <span>Animate nhiều thuộc tính, ba hiệu ứng nối tiếp.</span>
+              <code>.animate({left: &#x27;495px&#x27;})</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Gửi request</h2>
+          <p>Exercise 10.9–10.10</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise09/index.html">
+              <span class="card-no">10.9</span>
+              <strong>GET Requests</strong>
+              <span>Lấy danh sách thành phố dạng JSON bằng $.get.</span>
+              <code>$.get(url, function (data, status))</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise10/index.html">
+              <span class="card-no">10.10</span>
+              <strong>jqXHR Handling</strong>
+              <span>done, fail, always và ảnh đang tải.</span>
+              <code>.done().fail().always()</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <aside class="note">
+        <p><strong>Ghi chú khi kiểm tra</strong></p>
+        <ul>
+        <li>jQuery được nạp từ CDN bằng https, nếu lỗi sẽ dùng file <code>Lab10/js/jquery-3.1.1.min.js</code>.</li>
+        <li>Exercise 10.2: đề dùng <code>$('#first').html()</code>, nhưng làm vậy sẽ xóa luôn textarea của bước sau, nên em đổi sang <code>#pageTitle</code>.</li>
+        <li>Exercise 10.9 và 10.10: web service của đề chỉ có http. Khi trang chạy bằng https (GitHub Pages), code dùng bản sao dữ liệu <code>Lab10/data/cities.json</code> để không bị trình duyệt chặn.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Mai Hải Sơn · 87243020286 · Phát triển ứng dụng TMĐT, Chương 4: JavaScript</p>
+      <p><a href="https://github.com/haisonmai247-coder">GitHub: haisonmai247-coder</a></p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Lên đầu trang">&uarr;</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

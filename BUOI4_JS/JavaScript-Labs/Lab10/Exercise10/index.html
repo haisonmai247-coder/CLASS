@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>      
+    <title>Lab 10</title>
+    <link rel="stylesheet" href="../../css/lab-bar.css">    
+    <link rel="stylesheet" href="../css/consume.css">
+        
+    <!-- Exercise 10.1: nạp jQuery từ CDN (https để chạy được trên GitHub Pages) -->
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <!-- nếu CDN lỗi (không có mạng) thì nạp bản jQuery lưu trong máy -->
+    <script type="text/javascript">
+    window.jQuery ||
+        document.write('<script src="../js/jquery-3.1.1.min.js"><\/script>');
+    </script>    
+    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough10.js"></script>      
+    
+</head>
+<body >
+
+<div class="jl-bar"><a href="../index.html">&larr; Lab 10</a><strong>Exercise 10.10 – jqXHR Handling</strong><a href="../../index.html">Trang chủ</a></div>
+<p class="jl-hint">Bấm <strong>Consume</strong> để tải dữ liệu bằng jqXHR (<code>done</code> &rarr; <code>always</code>). Bấm <strong>Thử lỗi</strong> để gọi một địa chỉ không tồn tại và xem nhánh <code>fail</code>.</p>
+<button id="consume">Consume</button>
+<button id="consumeError">Thử lỗi (fail)</button>
+<p id="source"></p> 
+<div id="results">
+    <ul></ul>
+</div>
+<div class="animLoading"><img src="../images/ajax-loader.gif" /></div>  
+       
+</body>
+  
+    
+</html>

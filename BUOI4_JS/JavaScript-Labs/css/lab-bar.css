@@ -1,0 +1,31 @@
+/* Thanh điều hướng nhỏ ở đầu mỗi trang Exercise.
+   Dùng class riêng (jl-) để không đụng tới CSS gốc của bài Lab. */
+.jl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem 1rem;
+  margin: 0;
+  padding: .55rem 1rem;
+  background-color: #213643;
+  color: #fff;
+  font: 15px/1.4 "Segoe UI", Roboto, Arial, sans-serif;
+  text-align: left;
+}
+.jl-bar a {
+  color: #FDFCDC;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.jl-bar a:hover { color: #ED8030; text-decoration: underline; }
+.jl-bar strong { flex: 1; font-weight: 600; color: #fff; }
+.jl-hint {
+  margin: 0;
+  padding: .45rem 1rem;
+  background-color: #FDFCDC;
+  color: #24323b;
+  border-bottom: 1px solid #e3dfb5;
+  font: 14px/1.5 "Segoe UI", Roboto, Arial, sans-serif;
+  text-align: left;
+}
+.jl-hint code { font-family: Consolas, Menlo, monospace; font-size: 13px; }

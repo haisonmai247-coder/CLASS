@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>      
+    <title>Lab 10</title>
+    <link rel="stylesheet" href="../../css/lab-bar.css">    
+    <link rel="stylesheet" href="../css/effects.css">
+    <!-- #box định vị tuyệt đối; lấy main làm mốc để thanh điều hướng phía trên không làm hộp đè lên nút Animate -->
+    <style>
+      main { position: relative; }
+      #box { top: 65px; left: 8px; }
+    </style>
+    
+    <!-- Exercise 10.1: nạp jQuery từ CDN (https để chạy được trên GitHub Pages) -->
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <!-- nếu CDN lỗi (không có mạng) thì nạp bản jQuery lưu trong máy -->
+    <script type="text/javascript">
+    window.jQuery ||
+        document.write('<script src="../js/jquery-3.1.1.min.js"><\/script>');
+    </script>    
+    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough08.js"></script>      
+    
+</head>
+<body >
+
+<div class="jl-bar"><a href="../index.html">&larr; Lab 10</a><strong>Exercise 10.8 – Complex Animations</strong><a href="../../index.html">Trang chủ</a></div>
+<p class="jl-hint">Bấm <strong>Animate</strong>: hộp đen chạy 3 hiệu ứng nối tiếp nhau. Tải lại trang để chạy lại từ đầu.</p>
+<main>
+    <div id="commandLine"><button>Animate</button></div>   
+    <div id="box"></div>  
+</main>
+       
+</body>
+  
+    
+</html>

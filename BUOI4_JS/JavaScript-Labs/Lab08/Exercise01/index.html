@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Exercise 8.1 - JavaScript Test</title>
+   <link rel="stylesheet" href="../../css/lab-bar.css">
+   <style>
+      body { margin: 0; font-family: Arial, sans-serif; }
+      main { max-width: 640px; margin: 3em auto; padding: 0 1em; text-align: center; }
+      .status { padding: 1.5em; border-radius: 6px; font-size: 1.6em; font-weight: bold; }
+      .on  { background-color: #dff0d8; color: #2b542c; border: 2px solid #3c763d; }
+      .off { background-color: #f2dede; color: #843534; border: 2px solid #a94442; }
+      ol { text-align: left; line-height: 1.7; }
+   </style>
+</head>
+<body>
+<div class="jl-bar"><a href="../index.html">&larr; Lab 08</a><strong>Exercise 8.1 – Enabling/Disabling JavaScript</strong><a href="../../index.html">Trang chủ</a></div>
+
+<main>
+   <h1>JavaScript Test</h1>
+
+   <!-- Khi JavaScript bật: script chạy và ghi ra dòng "enabled" -->
+   <script>
+      document.write('<p class="status on">You have JavaScript enabled</p>');
+   </script>
+
+   <!-- Khi JavaScript tắt: trình duyệt bỏ qua script và hiện nội dung noscript -->
+   <noscript>
+      <p class="status off">You have JavaScript disabled</p>
+   </noscript>
+
+   <h2>Cách bật / tắt JavaScript trong Chrome</h2>
+   <ol>
+      <li>Mở <strong>Settings</strong> &rarr; <strong>Privacy and security</strong> &rarr; <strong>Site settings</strong> &rarr; <strong>JavaScript</strong>.</li>
+      <li>Chọn <em>Don't allow sites to use JavaScript</em> để tắt, chọn lại <em>Sites can use JavaScript</em> để bật.</li>
+      <li>Hoặc mở DevTools (F12) &rarr; <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> &rarr; gõ <em>Disable JavaScript</em>.</li>
+      <li>Tải lại trang này để thấy thông báo thay đổi.</li>
+   </ol>
+   <p><small>Trang mẫu trong đề (examples.funwebdev.com/JavaScriptTest.php) hiện không còn truy cập được, nên em tự viết trang kiểm tra tương tự.</small></p>
+</main>
+</body>
+</html>

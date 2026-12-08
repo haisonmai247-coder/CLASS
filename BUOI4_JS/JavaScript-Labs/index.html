@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mai Hải Sơn – JavaScript Labs</title>
+  <meta name="description" content="Trang tổng hợp 3 bài thực hành JavaScript (Lab 08, 09, 10) của Mai Hải Sơn.">
+  <link rel="icon" href="images/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <div class="wrap">
+      <a class="brand" href="#top">JavaScript <span>Labs</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#bai-lab">Bài Lab</a></li>
+        <li><a href="#da-hoc">Đã học</a></li>
+        <li><a href="#tu-danh-gia">Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">// Chương 4 · JavaScript</p>
+        <h1>Mai Hải Sơn</h1>
+        <p class="lead">Trang tổng hợp 30 bài thực hành JavaScript trong Lab 08, Lab 09 và Lab 10.</p>
+        <div class="person">
+          <img class="avatar" src="images/avatar.svg" alt="Ảnh đại diện của Mai Hải Sơn" width="112" height="112">
+          <dl class="profile">
+            <div><dt>MSSV</dt><dd>87243020286</dd></div>
+            <div><dt>Lớp học phần</dt><dd>26C3INF50902701</dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/haisonmai247-coder">haisonmai247-coder</a></dd></div>
+            <div><dt>Học phần</dt><dd>Phát triển ứng dụng TMĐT</dd></div>
+          </dl>
+        </div>
+        <p class="actions">
+          <a class="btn" href="Lab08/index.html">Lab 08</a>
+          <a class="btn" href="Lab09/index.html">Lab 09</a>
+          <a class="btn" href="Lab10/index.html">Lab 10</a>
+          <a class="btn btn-line" href="#bai-lab">Xem tất cả</a>
+        </p>
+      </div>
+      <div class="console" aria-label="Minh họa Console của trình duyệt">
+        <div class="console-bar"><i></i><i></i><i></i>Console</div>
+        <pre class="console-body" id="consoleBody" data-name="Mai Hải Sơn" data-mssv="87243020286" data-lop="26C3INF50902701" data-exercises="30">&gt; sinhVien.hoTen
+"Mai Hải Sơn"
+&gt; labs.length
+3</pre>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap block" id="gioi-thieu">
+      <h2>Về bài thực hành</h2>
+      <div class="intro">
+        <p>Ba bài Lab 08, 09 và 10 đi từ cú pháp cơ bản của JavaScript tới DOM, sự kiện và thư viện jQuery. Mục tiêu của tôi là hiểu một đoạn code thay đổi trang web ngay trên trình duyệt như thế nào, không cần tải lại trang, và biết cách tìm lỗi khi code không chạy.</p>
+        <p>HTML tạo nội dung, CSS lo giao diện, còn JavaScript giúp trang phản hồi lại người dùng. Ở website thương mại điện tử, JavaScript kiểm tra form đăng ký trước khi gửi, cập nhật giỏ hàng, tải thêm sản phẩm và hiện ảnh lớn khi rê chuột vào sản phẩm. Nhờ vậy khách mua hàng nhanh hơn và ít gặp lỗi hơn.</p>
+      </div>
+    </section>
+
+    <section class="wrap block" id="bai-lab">
+      <h2>Ba bài Lab</h2>
+      <ul class="labs">
+        <li class="lab">
+          <span class="lab-no">Lab 08</span>
+          <h3>JavaScript 1: Language Foundations</h3>
+          <p>Nhúng JavaScript vào trang, biến, kiểu dữ liệu, mảng, hàm và đối tượng.</p>
+          <p class="meta">12 bài · Lab08/</p>
+          <a class="btn" href="Lab08/index.html">Mở Lab 08 &rarr;</a>
+          <details>
+            <summary>Danh sách Exercise</summary>
+            <ol>
+              <li><a href="Lab08/Exercise01/index.html"><span>8.1</span>Enabling/Disabling JavaScript</a></li>
+              <li><a href="Lab08/Exercise02/index.html"><span>8.2</span>Embedded JavaScript</a></li>
+              <li><a href="Lab08/Exercise03/index.html"><span>8.3</span>External JavaScript</a></li>
+              <li><a href="Lab08/Exercise04/index.html"><span>8.4</span>Using noscript</a></li>
+              <li><a href="Lab08/Exercise05/index.html"><span>8.5</span>Using the Browser Console</a></li>
+              <li><a href="Lab08/Exercise06/index.html"><span>8.6</span>Using Built-in JavaScript Objects</a></li>
+              <li><a href="Lab08/Exercise07/index.html"><span>8.7</span>Arrays</a></li>
+              <li><a href="Lab08/Exercise08/index.html"><span>8.8</span>JavaScript Functions</a></li>
+              <li><a href="Lab08/Exercise09/index.html"><span>8.9</span>Functions as Objects</a></li>
+              <li><a href="Lab08/Exercise10/index.html"><span>8.10</span>Creating JavaScript Objects</a></li>
+              <li><a href="Lab08/Exercise11/index.html"><span>8.11</span>Arrays of Objects</a></li>
+              <li><a href="Lab08/Project/index.html"><span>8.P</span>Travel Posts (exercise.html)</a></li>
+            </ol>
+          </details>
+        </li>
+        <li class="lab">
+          <span class="lab-no">Lab 09</span>
+          <h3>JavaScript 2: DOM and Events</h3>
+          <p>Chọn và sửa phần tử bằng DOM, xử lý sự kiện, làm việc với form và kiểm tra dữ liệu.</p>
+          <p class="meta">8 bài · Lab09/</p>
+          <a class="btn" href="Lab09/index.html">Mở Lab 09 &rarr;</a>
+          <details>
+            <summary>Danh sách Exercise</summary>
+            <ol>
+              <li><a href="Lab09/Exercise01/index.html"><span>9.1</span>Basic DOM Selection</a></li>
+              <li><a href="Lab09/Exercise02/index.html"><span>9.2</span>DOM Family Relations</a></li>
+              <li><a href="Lab09/Exercise03/index.html"><span>9.3</span>Modifying the DOM</a></li>
+              <li><a href="Lab09/Exercise04/index.html"><span>9.4</span>Simple Event Handling</a></li>
+              <li><a href="Lab09/Exercise05/index.html"><span>9.5</span>Responding to Load Events</a></li>
+              <li><a href="Lab09/Exercise06/index.html"><span>9.6</span>Debugging Events</a></li>
+              <li><a href="Lab09/Exercise07/index.html"><span>9.7</span>Working with Forms</a></li>
+              <li><a href="Lab09/Exercise08/index.html"><span>9.8</span>Form Validation</a></li>
+            </ol>
+          </details>
+        </li>
+        <li class="lab">
+          <span class="lab-no">Lab 10</span>
+          <h3>JavaScript 3: jQuery</h3>
+          <p>Cài jQuery, bộ chọn, sự kiện, chèn phần tử, hiệu ứng và gửi GET request.</p>
+          <p class="meta">10 bài · Lab10/</p>
+          <a class="btn" href="Lab10/index.html">Mở Lab 10 &rarr;</a>
+          <details>
+            <summary>Danh sách Exercise</summary>
+            <ol>
+              <li><a href="Lab10/Exercise01/index.html"><span>10.1</span>Set Up jQuery</a></li>
+              <li><a href="Lab10/Exercise02/index.html"><span>10.2</span>Basic Selectors</a></li>
+              <li><a href="Lab10/Exercise03/index.html"><span>10.3</span>Advanced Selectors</a></li>
+              <li><a href="Lab10/Exercise04/index.html"><span>10.4</span>jQuery Listeners</a></li>
+              <li><a href="Lab10/Exercise05/index.html"><span>10.5</span>Inserting DOM Elements</a></li>
+              <li><a href="Lab10/Exercise06/index.html"><span>10.6</span>Simple jQuery Animation</a></li>
+              <li><a href="Lab10/Exercise07/index.html"><span>10.7</span>More jQuery Animation</a></li>
+              <li><a href="Lab10/Exercise08/index.html"><span>10.8</span>Complex Animations</a></li>
+              <li><a href="Lab10/Exercise09/index.html"><span>10.9</span>GET Requests</a></li>
+              <li><a href="Lab10/Exercise10/index.html"><span>10.10</span>jqXHR Handling</a></li>
+            </ol>
+          </details>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap block" id="da-hoc">
+      <h2>Những điều tôi đã học được</h2>
+      <div class="tabs" role="tablist" aria-label="Chọn bài Lab" hidden>
+        <button type="button" role="tab" id="tab-Lab08" aria-controls="learn-Lab08">Lab 08</button>
+        <button type="button" role="tab" id="tab-Lab09" aria-controls="learn-Lab09">Lab 09</button>
+        <button type="button" role="tab" id="tab-Lab10" aria-controls="learn-Lab10">Lab 10</button>
+      </div>
+      <div class="panel" id="learn-Lab08" role="tabpanel" aria-labelledby="tab-Lab08">
+        <h3>Lab 08 – JavaScript 1: Language Foundations</h3>
+        <ul class="learn">
+          <li><strong>Đưa JavaScript vào trang</strong>Script có thể viết ngay trong trang hoặc tách ra file .js riêng. Thẻ noscript dùng để báo cho người đã tắt JavaScript.</li>
+          <li><strong>Biến và kiểu dữ liệu</strong>Chuỗi tạo bằng new String() là object, nên so sánh === với chuỗi thường sẽ ra false. Vì vậy nên tạo chuỗi bằng dấu nháy.</li>
+          <li><strong>Đối tượng có sẵn</strong>String, Date, Math và Array có sẵn nhiều hàm: lấy ngày giờ, căn bậc hai, số ngẫu nhiên, push và unshift để thêm phần tử vào mảng.</li>
+          <li><strong>Vòng lặp và điều kiện</strong>Kết hợp for và if để in bảng lịch 30 ngày, tên ngày dài hơn 3 ký tự thì in nghiêng.</li>
+          <li><strong>Hàm</strong>Hàm nhận tham số, trả về giá trị và dùng lại được nhiều lần. Hàm cũng là object nên gán được vào biến hoặc truyền vào hàm khác.</li>
+          <li><strong>Đối tượng</strong>Tạo object bằng new Object(), bằng dấu {} hoặc bằng hàm khởi tạo khi cần nhiều object cùng kiểu, ví dụ nhiều đơn hàng.</li>
+          <li><strong>Console và Developer Tools</strong>Console chỉ ra lỗi nằm ở dòng nào (như khi gõ sai doccumment) và cho phép thử giá trị của biến ngay trên trình duyệt.</li>
+        </ul>
+      </div>
+      <div class="panel" id="learn-Lab09" role="tabpanel" aria-labelledby="tab-Lab09">
+        <h3>Lab 09 – JavaScript 2: DOM and Events</h3>
+        <ul class="learn">
+          <li><strong>Chọn phần tử</strong>Dùng getElementById, getElementsByClassName, querySelector và querySelectorAll để lấy đúng phần tử cần sửa.</li>
+          <li><strong>Đọc và sửa nội dung</strong>innerHTML lấy cả thẻ, innerText chỉ lấy chữ. Đổi thuộc tính bằng setAttribute, đổi màu nền bằng style.</li>
+          <li><strong>Thêm và xóa phần tử</strong>createElement, createTextNode và appendChild để thêm phần tử mới; removeChild để xóa phần tử có sẵn.</li>
+          <li><strong>Sự kiện</strong>addEventListener gắn hàm xử lý cho click, mouseover, mouseout. Script đặt trong head phải chờ sự kiện load mới tìm thấy phần tử.</li>
+          <li><strong>Form và kiểm tra dữ liệu</strong>focus và blur làm nổi ô đang nhập. Khi còn ô trống, preventDefault chặn gửi form và báo lỗi ngay trên trang.</li>
+          <li><strong>Gỡ lỗi sự kiện</strong>Đặt breakpoint trong tab Sources để dừng chương trình và xem biến e, e.target đúng lúc sự kiện xảy ra.</li>
+        </ul>
+      </div>
+      <div class="panel" id="learn-Lab10" role="tabpanel" aria-labelledby="tab-Lab10">
+        <h3>Lab 10 – JavaScript 3: jQuery</h3>
+        <ul class="learn">
+          <li><strong>Cài jQuery</strong>Nạp jQuery từ CDN; nếu không có mạng thì dùng file jQuery lưu sẵn trong thư mục js.</li>
+          <li><strong>Bộ chọn jQuery</strong>$() chọn phần tử bằng cú pháp giống CSS, có thêm :password, :nth-child, :contains. Một lệnh áp dụng cho cả nhóm, không cần vòng lặp.</li>
+          <li><strong>Sự kiện</strong>on() gắn sự kiện, off() gỡ sự kiện, $(function(){}) chờ DOM sẵn sàng. Có thể gắn nhiều sự kiện nối tiếp nhau.</li>
+          <li><strong>Thao tác DOM</strong>after, before, append, prepend và các bản đảo ngược appendTo, prependTo, insertBefore để chèn phần tử mới vào đúng chỗ.</li>
+          <li><strong>Hiệu ứng</strong>fade, slide và animate tạo chuyển động; nhiều lệnh animate viết liền nhau sẽ chạy lần lượt.</li>
+          <li><strong>GET request và jqXHR</strong>$.get lấy dữ liệu JSON mà không tải lại trang. done, fail, always giúp xử lý cả khi lỗi và ẩn ảnh đang tải.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="reflect" id="tu-danh-gia">
+      <div class="wrap">
+        <h2>Tự đánh giá</h2>
+        <p>Sau ba bài Lab, phần tôi nắm chắc nhất là chọn phần tử bằng DOM và gắn sự kiện bằng addEventListener, vì hầu như chức năng tương tác nào cũng bắt đầu từ hai việc này. Lab 09 hữu ích nhất: chỉ vài dòng code đã kiểm tra được form và báo lỗi ngay trên trang. Lab 10 khó nhất ở phần GET request, vì web service của đề chỉ chạy bằng http nên bị chặn trên GitHub Pages; tôi phải tìm hiểu lỗi mixed content và dùng file JSON dự phòng. Với website bán hàng, tôi có thể kiểm tra form đăng ký, cập nhật số lượng trong giỏ hàng, tải danh sách sản phẩm và thêm hiệu ứng khi rê chuột. Tôi cần luyện thêm cách viết JavaScript hiện đại như let, const, fetch và cách dùng debugger để tìm lỗi nhanh hơn.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Mai Hải Sơn · 87243020286 · Phát triển ứng dụng TMĐT, Chương 4: JavaScript</p>
+      <p><a href="https://github.com/haisonmai247-coder">GitHub: haisonmai247-coder</a></p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Lên đầu trang">&uarr;</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

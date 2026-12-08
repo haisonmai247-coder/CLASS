@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 08 – JavaScript 1: Language Foundations</title>
+  <link rel="icon" href="../images/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <div class="wrap">
+      <a class="brand" href="../index.html">JavaScript <span>Labs</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="../index.html">Trang chủ</a></li>
+        <li><a href="../Lab08/index.html">Lab 08</a></li>
+        <li><a href="../Lab09/index.html">Lab 09</a></li>
+        <li><a href="../Lab10/index.html">Lab 10</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html">Trang chủ</a> / Lab 08</p>
+      <h1>Lab 08 – JavaScript 1: Language Foundations</h1>
+      <p class="lead">Nhúng JavaScript vào trang, biến, kiểu dữ liệu, mảng, hàm và đối tượng. Chọn một Exercise để xem kết quả chạy trên trình duyệt.</p>
+      <nav class="lab-switch" aria-label="Chuyển bài Lab">
+        <a href="../Lab08/index.html" aria-current="page">Lab 08</a>
+        <a href="../Lab09/index.html">Lab 09</a>
+        <a href="../Lab10/index.html">Lab 10</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap block">
+      <section class="group">
+        <header class="group-head">
+          <h2>Đưa JavaScript vào trang</h2>
+          <p>Exercise 8.1–8.5</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise01/index.html">
+              <span class="card-no">8.1</span>
+              <strong>Enabling/Disabling JavaScript</strong>
+              <span>Trang tự kiểm tra JavaScript đang bật hay tắt.</span>
+              <code>&lt;noscript&gt;</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise02/index.html">
+              <span class="card-no">8.2</span>
+              <strong>Embedded JavaScript</strong>
+              <span>Hộp thoại Hello World! từ script trong thẻ head.</span>
+              <code>alert(&quot;Hello World!&quot;)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise03/index.html">
+              <span class="card-no">8.3</span>
+              <strong>External JavaScript</strong>
+              <span>Nạp file hello.js, ghi chữ và biến đếm ra trang.</span>
+              <code>&lt;script src=&quot;hello.js&quot;&gt;</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise04/index.html">
+              <span class="card-no">8.4</span>
+              <strong>Using noscript</strong>
+              <span>Thông báo dự phòng cho người đã tắt JavaScript.</span>
+              <code>&lt;noscript&gt;…&lt;/noscript&gt;</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise05/index.html">
+              <span class="card-no">8.5</span>
+              <strong>Using the Browser Console</strong>
+              <span>console.log, warn, error và tìm lỗi doccumment.</span>
+              <code>console.warn()</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Đối tượng có sẵn và mảng</h2>
+          <p>Exercise 8.6–8.7</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise06/index.html">
+              <span class="card-no">8.6</span>
+              <strong>Using Built-in JavaScript Objects</strong>
+              <span>String, Date, Math; so sánh == và ===.</span>
+              <code>typeof  new Date()</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise07/index.html">
+              <span class="card-no">8.7</span>
+              <strong>Arrays</strong>
+              <span>push, unshift và vòng lặp tạo bảng lịch 30 ngày.</span>
+              <code>daysOfWeek.unshift(&quot;Sun&quot;)</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Hàm</h2>
+          <p>Exercise 8.8–8.9</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise08/index.html">
+              <span class="card-no">8.8</span>
+              <strong>JavaScript Functions</strong>
+              <span>Tham số, giá trị trả về và phạm vi của biến.</span>
+              <code>function outputBox(num)</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise09/index.html">
+              <span class="card-no">8.9</span>
+              <strong>Functions as Objects</strong>
+              <span>Hàm lồng nhau, hàm vô danh, truyền hàm làm tham số.</span>
+              <code>calculateTax(amount, function(){…})</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Đối tượng</h2>
+          <p>Exercise 8.10–8.11</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Exercise10/index.html">
+              <span class="card-no">8.10</span>
+              <strong>Creating JavaScript Objects</strong>
+              <span>new Object(), object literal và hàm khởi tạo.</span>
+              <code>this.output = function()</code>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="Exercise11/index.html">
+              <span class="card-no">8.11</span>
+              <strong>Arrays of Objects</strong>
+              <span>Duyệt mảng quốc gia bằng for…in, kèm ảnh cờ.</span>
+              <code>for (var p in c)</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="group">
+        <header class="group-head">
+          <h2>Bài tổng hợp</h2>
+          <p>exercise.html</p>
+        </header>
+        <ul class="cards">
+          <li>
+            <a class="card" href="Project/index.html">
+              <span class="card-no">8.P</span>
+              <strong>Travel Posts (exercise.html)</strong>
+              <span>Dựng lại trang Travel Posts bằng các hàm đọc dữ liệu từ travel-data.js.</span>
+              <code>document.write(outputPosts(posts))</code>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <aside class="note">
+        <p><strong>Ghi chú khi kiểm tra</strong></p>
+        <ul>
+        <li>Exercise 8.1: trang mẫu examples.funwebdev.com của đề không còn truy cập được, nên em tự viết trang kiểm tra dùng <code>script</code> và <code>noscript</code>.</li>
+        <li>Exercise 8.2 và 8.3 hiện hộp thoại <code>alert("Hello World!")</code> khi mở trang, đúng theo đề.</li>
+        <li>Exercise 8.5 có thêm trang <a href="Exercise05/error-demo.html">error-demo.html</a> giữ lại lỗi <code>doccumment</code> của bước 4.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Mai Hải Sơn · 87243020286 · Phát triển ứng dụng TMĐT, Chương 4: JavaScript</p>
+      <p><a href="https://github.com/haisonmai247-coder">GitHub: haisonmai247-coder</a></p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Lên đầu trang">&uarr;</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

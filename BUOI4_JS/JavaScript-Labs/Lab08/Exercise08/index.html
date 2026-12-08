@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Lab 8</title>
+   <link rel="stylesheet" type="text/css" href="../css/lab08.css" />
+   <link rel="stylesheet" href="../../css/lab-bar.css">
+   <script type="text/javascript" language="javascript" src="js/lab08-walkthrough08.js"></script>
+</head>
+<body>
+<div class="jl-bar"><a href="../index.html">&larr; Lab 08</a><strong>Exercise 8.8 – JavaScript Functions</strong><a href="../../index.html">Trang chủ</a></div>
+<p class="jl-hint">Mở <code>F12</code> &rarr; <strong>Console</strong> để xem kết quả kiểm tra phạm vi (scope) của biến <code>box</code>.</p>
+<header>
+  <h1>Illustrating Function Usage</h1>
+</header>
+
+<h2>Output will go here</h2>
+
+<script>
+   // add function calls here
+   for (count = 1; count < 6; count++) {
+      document.write(outputBox(count));
+   }
+
+   // bước 9: box được khai báo bằng var bên trong hàm nên ở ngoài hàm không truy cập được.
+   // (Nếu gọi thẳng console.log(box) sẽ gặp lỗi "box is not defined".)
+   if (typeof box === "undefined") {
+      console.log("box is not defined here -> box chỉ có phạm vi bên trong hàm outputBox()");
+   } else {
+      console.log(box);
+   }
+
+   // bước 10: bỏ var -> box trở thành biến toàn cục (xem hàm outputBoxNoVar)
+   outputBoxNoVar(6);
+   console.log("Sau khi bỏ var, box là biến toàn cục: " + box);
+</script>
+
+<footer>
+  <p><em>Copyright &copy; 2015</em></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="MHS">
+  <rect width="200" height="200" fill="#213643"/>
+  <circle cx="100" cy="82" r="36" fill="#FDFCDC"/>
+  <path d="M30 200c0-46 32-70 70-70s70 24 70 70z" fill="#ED8030"/>
+  <text x="100" y="186" text-anchor="middle" font-family="Trebuchet MS, Tahoma, sans-serif" font-weight="700" font-size="26" fill="#213643">MHS</text>
+</svg>
