@@ -51,12 +51,3 @@ JavaScript-Labs/
 - Lab 09: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/Lab09/
 - Lab 10: https://haisonmai247-coder.github.io/CLASS/BUOI4_JS/JavaScript-Labs/Lab10/
 
-## 6. Hướng dẫn truy cập và kiểm tra
-1. Mở trang chủ trên GitHub Pages, chọn **Lab 08**, **Lab 09** hoặc **Lab 10**.
-2. Ở trang mỗi Lab, chọn một Exercise. Đầu mỗi trang Exercise có thanh điều hướng để quay lại Lab hoặc trang chủ, kèm dòng gợi ý cách thử.
-3. Một số bài cần mở DevTools (`F12`):
-   - 8.5, 8.8, 9.2: xem tab **Console**.
-   - 9.6: tab **Sources**, đặt breakpoint ở dòng `alert`.
-   - 8.1: tắt JavaScript trong cài đặt trình duyệt rồi tải lại trang.
-4. Bài 8.2, 8.3, 9.5, 9.6 và 10.10 (nút "Thử lỗi") có hộp thoại `alert`, bấm OK để tiếp tục.
-5. Chạy trên máy: mở `index.html` bằng trình duyệt. Lab 10 cần Internet để tải jQuery từ CDN (nếu không có sẽ dùng bản trong `Lab10/js`). Bài 10.9 và 10.10 trên máy gọi web service http của đề; trên GitHub Pages (https) dùng `Lab10/data/cities.json`.
