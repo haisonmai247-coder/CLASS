@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UEH Sneaker - Shop giày sinh viên</title>
+
+    <!-- Bootstrap 3 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
+    <!-- Thư viện đánh giá sao (thay thế glyphicon-star) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/css/star-rating.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.min.css">
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== THANH MENU ===== -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu">
+                    <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="index.html">👟 UEH Sneaker</a>
+            </div>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="index.html">Trang chủ</a></li>
+                    <li><a href="#products">Sản phẩm</a></li>
+                    <li><a href="#footer">Liên hệ</a></li>
+                </ul>
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="#" data-toggle="modal" data-target="#cart-modal">
+                            <span class="glyphicon glyphicon-shopping-cart"></span> Giỏ hàng
+                            <span class="badge" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== BANNER ===== -->
+    <div class="jumbotron banner">
+        <div class="container text-center">
+            <h1>Giày đẹp - Giá sinh viên</h1>
+            <p>Giảm đến 30% cho bạn nào có thẻ sinh viên UEH 🎓</p>
+            <a href="#products" class="btn btn-warning btn-lg">Mua ngay</a>
+        </div>
+    </div>
+
+    <!-- ===== DANH SÁCH SẢN PHẨM ===== -->
+    <div class="container" id="products">
+        <div class="row filter-bar">
+            <div class="col-md-6">
+                <div class="btn-group btn-group-sm cat-group">
+                    <button class="btn btn-default cat-btn active" data-cat="all">Tất cả</button>
+                    <button class="btn btn-default cat-btn" data-cat="Chạy bộ">Chạy bộ</button>
+                    <button class="btn btn-default cat-btn" data-cat="Thời trang">Thời trang</button>
+                    <button class="btn btn-default cat-btn" data-cat="Dép - Sandal">Dép</button>
+                    <button class="btn btn-default cat-btn" data-cat="Công sở">Công sở</button>
+                    <button class="btn btn-default cat-btn" data-cat="Trẻ em">Trẻ em</button>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <input type="text" id="search" class="form-control input-sm" placeholder="🔍 Tìm sản phẩm...">
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <select id="sort" class="form-control input-sm">
+                    <option value="">Sắp xếp mặc định</option>
+                    <option value="asc">Giá thấp → cao</option>
+                    <option value="desc">Giá cao → thấp</option>
+                    <option value="rating">Đánh giá cao nhất</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Sản phẩm được thêm vào đây bằng jQuery (js/index.js) -->
+        <div class="row" id="product-list"></div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-4">
+                    <h4>UEH Sneaker</h4>
+                    <p>Shop giày dành cho sinh viên - đồ án môn Phát triển ứng dụng TMĐT.</p>
+                </div>
+                <div class="col-sm-4">
+                    <h4>Liên hệ</h4>
+                    <p>📍 59C Nguyễn Đình Chiểu, Q.3, TP.HCM<br>📞 0909 000 000</p>
+                </div>
+                <div class="col-sm-4">
+                    <h4>Chính sách</h4>
+                    <p>Đổi trả trong 7 ngày<br>Freeship đơn từ 500.000đ</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== POPUP GIỎ HÀNG ===== -->
+    <div class="modal fade" id="cart-modal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">🛒 Giỏ hàng của bạn</h4>
+                </div>
+                <div class="modal-body table-responsive" id="cart-body"></div>
+                <div class="modal-footer">
+                    <b class="pull-left">Tổng cộng: <span id="cart-total" class="text-danger">0đ</span></b>
+                    <button class="btn btn-default" data-dismiss="modal">Tiếp tục mua</button>
+                    <button class="btn btn-success" id="btn-checkout">Thanh toán</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS: jQuery -> Bootstrap -> các thư viện -> code của mình -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@1.12.4/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/js/star-rating.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

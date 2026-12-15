@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flappy UEH - Chim tốt nghiệp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1 class="title">🎓 Flappy UEH</h1>
+
+    <!-- Khung game -->
+    <div id="container">
+        <div id="level">Level 1</div>
+        <div id="best">🏆 0</div>
+        <span id="score">0</span>
+
+        <div id="bird"></div>
+
+        <!-- Ống khói = cây bút chì: pole_1 ở trên, pole_2 ở dưới -->
+        <div id="pole_1" class="pole"></div>
+        <div id="pole_2" class="pole"></div>
+
+        <div id="level-up">LEVEL UP!</div>
+
+        <!-- Màn hình bắt đầu / kết thúc -->
+        <div id="overlay">
+            <h2 id="overlay-title">Sẵn sàng chưa?</h2>
+            <p id="overlay-text">Nhấn phím <b>⬇ (mũi tên xuống)</b> để bắt đầu</p>
+            <label class="mode">
+                <input type="checkbox" id="easy-mode" checked>
+                Chế độ mượt (nâng cao)
+            </label>
+            <p class="hint" id="hint-text"></p>
+        </div>
+    </div>
+
+    <!-- Nút cho điện thoại (không có bàn phím) -->
+    <button id="touch-btn">⬇ Bay lên</button>
+
+    <div class="guide">
+        <p><b>⬇</b> Bay lên &nbsp;|&nbsp; <b>P</b> Tạm dừng &nbsp;|&nbsp; <b>Enter</b> Chơi lại &nbsp;|&nbsp; <b>M</b> Bật/tắt âm thanh</p>
+        <p>Level 2: 5 điểm • Level 3: 20 điểm • Level 4: 40 điểm • 🏁 50 điểm: Chiến thắng</p>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

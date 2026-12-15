@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chi tiết sản phẩm - UEH Sneaker</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
+    <!-- xZoom: xem / chọn / phóng to hình ảnh -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xzoom@1.0.15/dist/xzoom.css">
+    <!-- Star rating -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/css/star-rating.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== THANH MENU ===== -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu">
+                    <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="index.html">👟 UEH Sneaker</a>
+            </div>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="nav navbar-nav">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li class="active"><a href="index.html#products">Sản phẩm</a></li>
+                </ul>
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="#" data-toggle="modal" data-target="#cart-modal">
+                            <span class="glyphicon glyphicon-shopping-cart"></span> Giỏ hàng
+                            <span class="badge" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container page-detail">
+        <ol class="breadcrumb">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="index.html#products">Sản phẩm</a></li>
+            <li class="active" id="breadcrumb-name"></li>
+        </ol>
+
+        <div class="row">
+            <!-- Hình ảnh sản phẩm -->
+            <div class="col-sm-6" id="gallery"></div>
+
+            <!-- Thông tin sản phẩm -->
+            <div class="col-sm-6">
+                <small class="text-muted" id="p-category"></small>
+                <h2 id="p-name"></h2>
+                <div id="p-rating" class="rating-row"></div>
+                <h3 id="p-price"></h3>
+                <p id="p-desc"></p>
+
+                <div id="p-stock"></div>
+
+                <p><b>Chọn size:</b></p>
+                <div class="btn-group size-group">
+                    <button class="btn btn-default size-btn" data-size="38">38</button>
+                    <button class="btn btn-default size-btn" data-size="39">39</button>
+                    <button class="btn btn-default size-btn active" data-size="40">40</button>
+                    <button class="btn btn-default size-btn" data-size="41">41</button>
+                    <button class="btn btn-default size-btn" data-size="42">42</button>
+                </div>
+
+                <p><b>Số lượng:</b></p>
+                <div class="input-group qty-group">
+                    <span class="input-group-btn"><button class="btn btn-default" id="qty-minus">−</button></span>
+                    <input type="number" id="qty" class="form-control text-center" value="1" min="1">
+                    <span class="input-group-btn"><button class="btn btn-default" id="qty-plus">+</button></span>
+                </div>
+
+                <button class="btn btn-danger btn-lg" id="btn-add-detail">
+                    <span class="glyphicon glyphicon-shopping-cart"></span> Thêm vào giỏ hàng
+                </button>
+            </div>
+        </div>
+
+        <!-- Đánh giá -->
+        <div class="row section">
+            <div class="col-md-6">
+                <h3>Đánh giá của khách hàng</h3>
+                <div id="review-list"></div>
+            </div>
+            <div class="col-md-6">
+                <h3>Viết đánh giá</h3>
+                <form id="review-form">
+                    <input id="my-rating" type="text" value="0">
+                    <div class="form-group">
+                        <input type="text" id="review-name" class="form-control" placeholder="Tên của bạn">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="review-text" class="form-control" rows="3" placeholder="Bạn thấy sản phẩm thế nào?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Sản phẩm khác -->
+        <div class="section">
+            <h3>Có thể bạn cũng thích</h3>
+            <div class="row" id="related"></div>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <div class="container text-center">
+            <p>© UEH Sneaker - Đồ án môn Phát triển ứng dụng TMĐT</p>
+        </div>
+    </footer>
+
+    <!-- ===== POPUP GIỎ HÀNG ===== -->
+    <div class="modal fade" id="cart-modal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">🛒 Giỏ hàng của bạn</h4>
+                </div>
+                <div class="modal-body table-responsive" id="cart-body"></div>
+                <div class="modal-footer">
+                    <b class="pull-left">Tổng cộng: <span id="cart-total" class="text-danger">0đ</span></b>
+                    <button class="btn btn-default" data-dismiss="modal">Tiếp tục mua</button>
+                    <button class="btn btn-success" id="btn-checkout">Thanh toán</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@1.12.4/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xzoom@1.0.15/dist/xzoom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/js/star-rating.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-star-rating@4.1.2/themes/krajee-svg/theme.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/detail.js"></script>
+</body>
+</html>

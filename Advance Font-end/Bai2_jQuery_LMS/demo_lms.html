@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo trang LMS UEH (giả lập Moodle)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; color: #333; }
+    header { background: #005baa; color: #fff; padding: 14px 20px; }
+    header h1 { margin: 0; font-size: 20px; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .box { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+    ul.topics, ul.section { list-style: none; padding: 0; margin: 0; }
+    li.section.main { border-bottom: 1px solid #e5e5e5; padding: 10px 0; }
+    .sectionname { margin: 0 0 6px; font-size: 16px; color: #005baa; }
+    li.activity { padding: 6px 10px; }
+    li.activity a { text-decoration: none; color: #333; }
+    .accesshide { position: absolute; left: -10000px; }
+    .activity-dates { font-size: 12px; color: #666; margin-left: 24px; }
+    button { background: #f5a623; border: 0; color: #fff; padding: 10px 18px; border-radius: 6px; font-size: 15px; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+    th { background: #005baa; color: #fff; }
+    tr.no td { color: #999; }
+    #fifth { margin-top: 12px; padding: 10px; background: #fff3cd; border-radius: 6px; display: none; }
+    @media (max-width: 800px) { .wrap { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header><h1>LMS UEH - Phát triển ứng dụng TMĐT (trang giả lập để test)</h1></header>
+
+  <div class="wrap">
+    <!-- BÊN TRÁI: cấu trúc giống trang môn học Moodle thật -->
+    <div class="box">
+      <ul class="topics">
+        <li class="section main course-section" id="section-0">
+          <h3 class="sectionname"><span>Chung</span></h3>
+          <ul class="section img-text">
+            <li class="activity forum modtype_forum" id="module-1">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-1">💬 <span class="instancename">Thông báo của giảng viên<span class="accesshide"> Diễn đàn</span></span></a>
+              </div>
+            </li>
+            <li class="activity resource modtype_resource" id="module-2">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-2">📄 <span class="instancename">Đề cương môn học<span class="accesshide"> Tập tin</span></span></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-1">
+          <h3 class="sectionname"><span>Tài liệu tham khảo</span></h3>
+          <ul class="section img-text">
+            <li class="activity resource modtype_resource" id="module-3">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-3">📄 <span class="instancename">Giáo trình Phát triển ứng dụng Web<span class="accesshide"> Tập tin</span></span></a>
+              </div>
+            </li>
+            <li class="activity url modtype_url" id="module-4">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-4">🔗 <span class="instancename">W3Schools - jQuery Tutorial<span class="accesshide"> URL</span></span></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-2">
+          <h3 class="sectionname"><span>Chương 1: HTML & CSS căn bản</span></h3>
+          <ul class="section img-text">
+            <li class="activity resource modtype_resource" id="module-5">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-5">📄 <span class="instancename">Slide chương 1<span class="accesshide"> Tập tin</span></span></a>
+              </div>
+            </li>
+            <li class="activity assign modtype_assign" id="module-6">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-6">📝 <span class="instancename">Bài tập 1 - Trang giới thiệu bản thân<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 14 tháng 9 2025, 11:59 PM</div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-3">
+          <h3 class="sectionname"><span>Chương 2: Bootstrap & Responsive</span></h3>
+          <ul class="section img-text">
+            <li class="activity resource modtype_resource" id="module-7">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-7">📄 <span class="instancename">Slide chương 2<span class="accesshide"> Tập tin</span></span></a>
+              </div>
+            </li>
+            <li class="activity assign modtype_assign" id="module-8">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-8">📝 <span class="instancename">Bài tập 2 - Landing page responsive<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 28 tháng 9 2025, 11:59 PM</div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-4">
+          <h3 class="sectionname"><span>Chương 3: JavaScript</span></h3>
+          <ul class="section img-text">
+            <li class="activity assign modtype_assign" id="module-9">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-9">📝 <span class="instancename">Bài tập 3 - Máy tính bỏ túi<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 12 tháng 10 2025, 11:59 PM</div>
+              </div>
+            </li>
+            <li class="activity assign modtype_assign" id="module-10">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-10">📝 <span class="instancename">Bài tập 4 - Form đăng ký có kiểm tra dữ liệu<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 19 tháng 10 2025, 11:59 PM</div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-5">
+          <h3 class="sectionname"><span>Chương 4: jQuery</span></h3>
+          <ul class="section img-text">
+            <li class="activity resource modtype_resource" id="module-11">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-11">📄 <span class="instancename">Slide chương 4<span class="accesshide"> Tập tin</span></span></a>
+              </div>
+            </li>
+            <li class="activity assign modtype_assign" id="module-12">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-12">📝 <span class="instancename">Bài tập 5 - jQuery đọc dữ liệu LMS<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 2 tháng 11 2025, 11:59 PM</div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-6">
+          <h3 class="sectionname"><span>Chương 5: Advance Front-end</span></h3>
+          <ul class="section img-text">
+            <li class="activity assign modtype_assign" id="module-13">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-13">📝 <span class="instancename">Bài tập 6 - Trang E-commerce + Flappy Bird<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+              <div class="activity-dates">
+                <div><strong>Mở:</strong> Thứ Hai, 1 tháng 9 2025, 12:00 AM</div>
+                <div><strong>Đến hạn:</strong> Chủ Nhật, 21 tháng 12 2025, 11:59 PM</div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-7">
+          <h3 class="sectionname"><span>Kiểm tra giữa kỳ</span></h3>
+          <ul class="section img-text">
+            <li class="activity quiz modtype_quiz" id="module-14">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-14">❓ <span class="instancename">Quiz giữa kỳ (trắc nghiệm)<span class="accesshide"> Đề thi</span></span></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="section main course-section" id="section-8">
+          <h3 class="sectionname"><span>Đồ án cuối kỳ</span></h3>
+          <ul class="section img-text">
+            <li class="activity assign modtype_assign" id="module-15">
+              <div class="activityinstance">
+                <a class="aalink" href="#module-15">📝 <span class="instancename">Nộp đồ án cuối kỳ (nhóm)<span class="accesshide"> Bài tập</span></span></a>
+              </div>
+            </li>
+          </ul>
+        </li>      </ul>
+    </div>
+
+    <!-- BÊN PHẢI: kết quả sau khi chạy script -->
+    <div class="box">
+      <p>Bấm nút để chạy file <b>lms_script.js</b>. Kết quả in ra Console (F12) và hiện bảng bên dưới.</p>
+      <button id="run">▶ Chạy script jQuery</button>
+      <div id="fifth"></div>
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <!-- Moodle thật đã có sẵn jQuery, trang demo thì tự thêm vào -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    $(function () {
+      // Khi script chạy xong sẽ phát sự kiện "lms:done" kèm dữ liệu
+      $(document).on("lms:done", function (e, report) {
+        var $fifth = $(".modtype_assign").eq(4);
+        $("#fifth").html("👉 <b>Bài nộp thứ 5:</b> " + $fifth.find(".instancename").clone().children().remove().end().text()).show();
+
+        var html = "<table><tr><th>Chủ đề</th><th>Có bài tập?</th><th>Tên bài tập</th><th>Deadline</th></tr>";
+        $.each(report, function (i, r) {
+          html += "<tr class='" + (r["Có bài tập?"] == "Không" ? "no" : "") + "'>" +
+                  "<td>" + r["Chủ đề"] + "</td><td>" + r["Có bài tập?"] + "</td>" +
+                  "<td>" + r["Tên bài tập"] + "</td><td>" + r["Deadline"] + "</td></tr>";
+        });
+        $("#result").html(html + "</table>");
+      });
+
+      // Nạp file lms_script.js khi bấm nút (giống như dán code vào Console)
+      $("#run").click(function () {
+        $(".modtype_assign").css({ background: "", outline: "" });
+        var s = document.createElement("script");
+        s.src = "lms_script.js?v=" + Date.now();
+        document.body.appendChild(s);
+      });
+    });
+  </script>
+</body>
+</html>

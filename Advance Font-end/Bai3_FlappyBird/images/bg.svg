@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520" preserveAspectRatio="none">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8ff"/><stop offset="1" stop-color="#d9f1ff"/></linearGradient></defs>
+  <rect width="360" height="520" fill="url(#sky)"/>
+  <g fill="#fff" opacity=".9">
+    <ellipse cx="70" cy="80" rx="40" ry="14"/><ellipse cx="95" cy="70" rx="25" ry="14"/>
+    <ellipse cx="260" cy="140" rx="45" ry="15"/><ellipse cx="285" cy="128" rx="25" ry="14"/>
+  </g>
+  <!-- tòa nhà trường -->
+  <g fill="#9fc3e0">
+    <rect x="10" y="400" width="60" height="120"/><rect x="80" y="360" width="80" height="160"/>
+    <rect x="170" y="390" width="50" height="130"/><rect x="230" y="340" width="70" height="180"/>
+    <rect x="305" y="410" width="55" height="110"/>
+  </g>
+  <g fill="#cfe4f5">
+    <rect x="92" y="375" width="12" height="12"/><rect x="118" y="375" width="12" height="12"/><rect x="144" y="375" width="12" height="12"/>
+    <rect x="242" y="355" width="12" height="12"/><rect x="268" y="355" width="12" height="12"/>
+    <rect x="242" y="385" width="12" height="12"/><rect x="268" y="385" width="12" height="12"/>
+  </g>
+  <text x="265" y="335" font-family="Arial" font-weight="bold" font-size="14" fill="#5b8db8" text-anchor="middle">UEH</text>
+</svg>

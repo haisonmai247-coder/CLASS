@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40" width="80" height="40" preserveAspectRatio="none">
+  <!-- đầu bút chì: cục tẩy màu hồng + vòng kim loại -->
+  <rect x="0" y="0" width="80" height="22" rx="4" fill="#ff7aa2" stroke="#b03a5b" stroke-width="2"/>
+  <rect x="2" y="22" width="76" height="16" fill="#c0c6cc" stroke="#7d858c" stroke-width="2"/>
+  <line x1="2" y1="27" x2="78" y2="27" stroke="#8d959c" stroke-width="2"/>
+  <line x1="2" y1="33" x2="78" y2="33" stroke="#8d959c" stroke-width="2"/>
+</svg>

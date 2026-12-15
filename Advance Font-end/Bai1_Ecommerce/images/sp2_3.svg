@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#d6fff7"/>
+<circle cx="400" cy="420" r="260" fill="#ffffff" opacity=".6"/>
+<text x="400" y="520" font-size="340" text-anchor="middle" style="filter:hue-rotate(220deg)" transform="rotate(12 400 400)">👟</text>
+<text x="400" y="110" font-family="Arial" font-size="56" font-weight="bold" text-anchor="middle" fill="#333">Street Pro</text>
+<text x="400" y="740" font-family="Arial" font-size="34" text-anchor="middle" fill="#666">Phía sau</text>
+</svg>
